@@ -1,0 +1,1047 @@
+
+/* ==========================================
+   PN_GATINHOS DA RUA
+   CONTACTOS
+   Identidade visual do projeto
+========================================== */
+
+
+/* PALETA */
+
+body[data-page="contactos"] {
+    --brand-red: #8f1717;
+    --brand-red-dark: #701111;
+    --ink: #171416;
+    --cream: #fbf8f5;
+    --paper: #fffefd;
+    --warm-white: #f5efeb;
+    --line: #e7deda;
+    --muted: #746a69;
+    --shadow: 0 20px 55px rgba(42, 19, 19, .12);
+
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body[data-page="contactos"] h1,
+body[data-page="contactos"] h2,
+body[data-page="contactos"] h3 {
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+body[data-page="contactos"] h1 em,
+body[data-page="contactos"] h2 em {
+    color: var(--brand-red);
+}
+
+
+/* ==========================================
+   CABEÇALHO
+========================================== */
+
+body[data-page="contactos"] .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255, 254, 253, .97);
+    border-bottom: 1px solid rgba(143, 23, 23, .10);
+    backdrop-filter: blur(14px);
+}
+
+body[data-page="contactos"] .header-inner {
+    min-height: 91px;
+}
+
+body[data-page="contactos"] .brand {
+    flex: 0 0 175px;
+    width: 175px;
+    display: block;
+}
+
+body[data-page="contactos"] .brand img {
+    width: 100%;
+    height: 90px;
+    object-fit: contain;
+}
+
+body[data-page="contactos"] .main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: clamp(14px, 1.7vw, 26px);
+}
+
+body[data-page="contactos"] .main-nav > a {
+    color: #342b2b;
+    font-size: .79rem;
+    font-weight: 750;
+}
+
+body[data-page="contactos"] .main-nav > a:hover,
+body[data-page="contactos"] .main-nav > a[aria-current="page"] {
+    color: var(--brand-red);
+}
+
+body[data-page="contactos"] .main-nav > a:not(.nav-cta)::after {
+    background: var(--brand-red);
+}
+
+body[data-page="contactos"] .main-nav .nav-cta {
+    color: #fff;
+    background: var(--brand-red);
+    border: 1px solid var(--brand-red);
+    border-radius: 999px;
+}
+
+body[data-page="contactos"] .main-nav .nav-cta:hover {
+    background: var(--brand-red-dark);
+}
+
+body[data-page="contactos"] .menu-toggle {
+    border-radius: 50%;
+    background: var(--cream);
+}
+
+
+/* ==========================================
+   ELEMENTOS GERAIS
+========================================== */
+
+body[data-page="contactos"] .eyebrow {
+    color: var(--brand-red);
+}
+
+body[data-page="contactos"] .button-primary {
+    color: #fff;
+    background: var(--brand-red);
+    border-color: var(--brand-red);
+    box-shadow: 0 9px 18px rgba(143, 23, 23, .15);
+}
+
+body[data-page="contactos"] .button-primary:hover {
+    color: #fff;
+    background: var(--brand-red-dark);
+    border-color: var(--brand-red-dark);
+}
+
+body[data-page="contactos"] .button-outline {
+    color: var(--ink);
+    border-color: #d5c7c2;
+    background: transparent;
+}
+
+body[data-page="contactos"] .button-outline:hover {
+    color: var(--brand-red);
+    border-color: var(--brand-red);
+    background: #fff;
+}
+
+
+/* ==========================================
+   HERO
+========================================== */
+
+body[data-page="contactos"] .contact-hero {
+    padding: 70px 0 85px;
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(143, 23, 23, .055),
+            transparent 27%
+        ),
+        var(--cream);
+}
+
+body[data-page="contactos"] .contact-hero-grid {
+    display: grid;
+    grid-template-columns: 1fr .85fr;
+    align-items: center;
+    gap: 65px;
+}
+
+body[data-page="contactos"] .contact-hero-copy {
+    max-width: 680px;
+}
+
+body[data-page="contactos"] .contact-hero h1 {
+    max-width: 680px;
+    margin: 0 0 25px;
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.8rem, 5vw, 4.4rem);
+    font-weight: 700;
+    letter-spacing: -.055em;
+    line-height: 1.06;
+}
+
+body[data-page="contactos"] .contact-hero h1 em {
+    color: var(--brand-red);
+}
+
+body[data-page="contactos"] .contact-hero .hero-lead {
+    max-width: 585px;
+    margin-bottom: 16px;
+    color: #625756;
+    font-size: 1rem;
+    line-height: 1.85;
+}
+
+body[data-page="contactos"] .contact-hero-description {
+    max-width: 585px;
+    color: var(--muted);
+    font-size: .89rem;
+    line-height: 1.85;
+}
+
+body[data-page="contactos"] .contact-hero .button-row {
+    margin-top: 27px;
+}
+
+
+/* Nota do hero */
+
+body[data-page="contactos"] .contact-hero-note {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: 460px;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+}
+
+body[data-page="contactos"] .contact-hero-note > span {
+    width: 40px;
+    height: 40px;
+    flex: 0 0 40px;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    background: var(--brand-red);
+    border-radius: 50%;
+    font-size: 1.1rem;
+}
+
+body[data-page="contactos"] .contact-hero-note p {
+    margin: 0;
+    color: var(--muted);
+    font-size: .79rem;
+    line-height: 1.55;
+}
+
+body[data-page="contactos"] .contact-hero-note strong {
+    color: var(--ink);
+}
+
+
+/* Fotografia do hero */
+
+body[data-page="contactos"] .contact-hero-photo {
+    position: relative;
+    height: 470px;
+    overflow: hidden;
+    border-radius: 22px;
+    background: var(--warm-white);
+    box-shadow: var(--shadow);
+}
+
+body[data-page="contactos"] .contact-hero-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+body[data-page="contactos"] .contact-photo-label {
+    position: absolute;
+    right: 18px;
+    bottom: 18px;
+    left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 16px 20px;
+    color: #fff;
+    border-radius: 13px;
+    background: rgba(23, 20, 22, .78);
+    backdrop-filter: blur(8px);
+}
+
+body[data-page="contactos"] .contact-photo-label strong {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.2rem;
+}
+
+body[data-page="contactos"] .contact-photo-label span {
+    color: rgba(255,255,255,.82);
+    font-size: .77rem;
+}
+
+
+/* ==========================================
+   INTRODUÇÃO
+========================================== */
+
+body[data-page="contactos"] .contact-intro {
+    background: var(--paper);
+}
+
+body[data-page="contactos"] .contact-intro-content {
+    max-width: 770px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+body[data-page="contactos"] .contact-intro h2 {
+    margin: 0 0 22px;
+    color: var(--ink);
+    font-size: clamp(2.1rem, 3.5vw, 3.1rem);
+    line-height: 1.15;
+}
+
+body[data-page="contactos"] .contact-intro-content p:not(.eyebrow) {
+    margin-bottom: 15px;
+    color: #625756;
+    font-size: .92rem;
+    line-height: 1.85;
+}
+
+
+/* ==========================================
+   ASSUNTOS DE CONTACTO
+========================================== */
+
+body[data-page="contactos"] .contact-topics {
+    background: var(--cream);
+}
+
+body[data-page="contactos"] .contact-topics .section-heading {
+    display: grid;
+    grid-template-columns: 1fr .8fr;
+    align-items: end;
+    gap: 40px;
+    margin-bottom: 38px;
+}
+
+body[data-page="contactos"] .contact-topics .section-heading h2 {
+    max-width: 620px;
+    margin: 0;
+    color: var(--ink);
+    font-size: clamp(2.1rem, 3.5vw, 3.1rem);
+    line-height: 1.15;
+}
+
+body[data-page="contactos"] .contact-topics .section-intro {
+    max-width: 470px;
+    margin: 0 0 5px;
+    color: var(--muted);
+    font-size: .9rem;
+    line-height: 1.85;
+}
+
+
+/* Grelha */
+
+body[data-page="contactos"] .contact-topics-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 23px;
+}
+
+
+/* Cartões */
+
+body[data-page="contactos"] .contact-topic-card {
+    position: relative;
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 28px 28px 27px;
+
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    background: var(--paper);
+
+    box-shadow: 0 7px 25px rgba(31, 16, 16, .035);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
+}
+
+body[data-page="contactos"] .contact-topic-card:hover {
+    border-color: #d8b9b5;
+    box-shadow: var(--shadow);
+    transform: translateY(-5px);
+}
+
+
+/* Numeração */
+
+body[data-page="contactos"] .contact-topic-number {
+    position: absolute;
+    top: 23px;
+    right: 24px;
+    color: #a52321;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: .9rem;
+    font-weight: 800;
+}
+
+
+/* Ícones */
+
+body[data-page="contactos"] .contact-topic-icon {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+
+    margin-bottom: 22px;
+
+    color: var(--brand-red);
+    background: #f5e9e6;
+    border-radius: 50%;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.8rem;
+}
+
+
+/* Texto */
+
+body[data-page="contactos"] .contact-topic-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+
+body[data-page="contactos"] .contact-topic-card h3 {
+    margin: 0 0 12px;
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.5rem;
+    line-height: 1.2;
+}
+
+body[data-page="contactos"] .contact-topic-card p {
+    flex-grow: 1;
+    margin: 0 0 22px;
+    color: var(--muted);
+    font-size: .85rem;
+    line-height: 1.8;
+}
+
+
+/* Links */
+
+body[data-page="contactos"] .contact-topic-card .text-link {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    gap: 9px;
+
+    margin-top: auto;
+
+    color: var(--brand-red);
+    font-size: .8rem;
+    font-weight: 900;
+}
+
+body[data-page="contactos"] .contact-topic-card .text-link:hover {
+    color: var(--brand-red-dark);
+}
+
+body[data-page="contactos"] .contact-topic-card .text-link span {
+    color: var(--brand-red);
+    transition: transform .2s ease;
+}
+
+body[data-page="contactos"] .contact-topic-card .text-link:hover span {
+    transform: translateX(4px);
+}
+
+
+/* ==========================================
+   PAINEL WHATSAPP
+========================================== */
+
+body[data-page="contactos"] .contact-whatsapp-section {
+    padding-top: 30px;
+    background: var(--paper);
+}
+
+body[data-page="contactos"] .contact-whatsapp-panel {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    align-items: center;
+    gap: 40px;
+
+    min-height: 370px;
+    overflow: hidden;
+    padding: 48px 55px;
+
+    color: #fff;
+    border-radius: 26px;
+    background: var(--brand-red);
+}
+
+body[data-page="contactos"] .contact-whatsapp-copy {
+    position: relative;
+    z-index: 1;
+    max-width: 650px;
+}
+
+body[data-page="contactos"] .contact-whatsapp-copy .eyebrow {
+    color: rgba(255,255,255,.77);
+}
+
+body[data-page="contactos"] .contact-whatsapp-copy h2 {
+    margin: 0 0 20px;
+    color: #fff;
+    font-size: clamp(2rem, 3.4vw, 3.1rem);
+    line-height: 1.15;
+}
+
+body[data-page="contactos"] .contact-whatsapp-copy h2 em {
+    color: #f1d9d5;
+}
+
+body[data-page="contactos"] .contact-whatsapp-copy > p:not(.eyebrow) {
+    max-width: 600px;
+    margin-bottom: 25px;
+    color: rgba(255,255,255,.85);
+    font-size: .89rem;
+    line-height: 1.8;
+}
+
+body[data-page="contactos"] .contact-whatsapp-copy .button-light {
+    color: var(--brand-red);
+    border-color: #fff;
+    background: #fff;
+}
+
+body[data-page="contactos"] .contact-whatsapp-copy .button-light:hover {
+    color: var(--brand-red-dark);
+    background: #f5efeb;
+}
+
+
+/* Decoração */
+
+body[data-page="contactos"] .contact-whatsapp-decoration {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+}
+
+body[data-page="contactos"] .contact-whatsapp-decoration::before {
+    position: absolute;
+    width: 235px;
+    height: 235px;
+    border: 1px solid rgba(255,255,255,.32);
+    border-radius: 50%;
+    content: "";
+}
+
+body[data-page="contactos"] .contact-whatsapp-decoration span {
+    color: rgba(255,255,255,.92);
+    font-size: 6rem;
+    line-height: 1.2;
+}
+
+body[data-page="contactos"] .contact-whatsapp-decoration p {
+    max-width: 240px;
+    margin: 15px 0 0;
+    color: #fff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.3rem;
+    line-height: 1.45;
+}
+
+
+/* ==========================================
+   MENSAGEM FINAL
+========================================== */
+
+body[data-page="contactos"] .contact-final {
+    background: var(--cream);
+}
+
+body[data-page="contactos"] .contact-final-content {
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+body[data-page="contactos"] .contact-final h2 {
+    margin: 0 0 22px;
+    color: var(--ink);
+    font-size: clamp(2rem, 3.7vw, 3rem);
+    line-height: 1.15;
+}
+
+body[data-page="contactos"] .contact-final-content > p:not(.eyebrow) {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: var(--muted);
+    font-size: .9rem;
+    line-height: 1.85;
+}
+
+
+/* RODAPÉ */
+
+body[data-page="ajudar"] .footer-brand img {
+    display: block;
+    width: 175px;
+    max-width: 100%;
+    height: auto;
+}
+
+body[data-page="ajudar"] .footer-message {
+    color: white;
+}
+
+body[data-page="ajudar"] .footer-message h2 {
+    color: white;
+}
+
+body[data-page="ajudar"] .footer-message p {
+    color: rgba(255, 255, 255, .7);
+}
+
+
+/* ==========================================
+   RESPONSIVIDADE
+========================================== */
+
+
+/* TABLETS */
+
+@media (max-width: 1100px) {
+
+    body[data-page="contactos"] .contact-hero-grid {
+        gap: 35px;
+    }
+
+    body[data-page="contactos"] .contact-topics-grid {
+        gap: 17px;
+    }
+
+}
+
+
+/* MENU E ECRÃS MÉDIOS */
+
+@media (max-width: 850px) {
+
+    body[data-page="contactos"] .header-inner {
+        min-height: 105px;
+    }
+
+    body[data-page="contactos"] .brand {
+        flex: 0 0 130px;
+        width: 130px;
+    }
+
+    body[data-page="contactos"] .brand img {
+        height: 67px;
+    }
+
+    body[data-page="contactos"] .menu-toggle {
+        display: flex;
+        flex: 0 0 44px;
+        margin-left: auto;
+    }
+
+    body[data-page="contactos"] .main-nav {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: 0;
+
+        display: none;
+        align-items: stretch;
+        flex-direction: column;
+        gap: 0;
+
+        max-height: calc(100dvh - 120px);
+        overflow-y: auto;
+
+        padding: 12px 24px 25px;
+
+        border-top: 1px solid var(--line);
+        background: var(--paper);
+        box-shadow: 0 18px 28px rgba(25, 12, 12, .10);
+    }
+
+    body[data-page="contactos"] .main-nav.is-open {
+        display: flex;
+    }
+
+    body[data-page="contactos"] .main-nav > a {
+        padding: 13px 5px;
+        border-bottom: 1px solid #f0e8e5;
+        font-size: .9rem;
+    }
+
+    body[data-page="contactos"] .main-nav > a:not(.nav-cta)::after {
+        display: none;
+    }
+
+    body[data-page="contactos"] .main-nav .nav-cta {
+        justify-content: center;
+        margin-top: 14px;
+        padding: 14px 18px;
+    }
+
+    body[data-page="contactos"] .contact-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    body[data-page="contactos"] .contact-hero-photo {
+        width: 100%;
+        max-width: 650px;
+        height: 390px;
+        margin: 0 auto;
+    }
+
+    body[data-page="contactos"] .contact-whatsapp-panel {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    body[data-page="contactos"] .contact-whatsapp-decoration {
+        padding-top: 10px;
+    }
+
+}
+
+
+/* TELEMÓVEIS */
+
+@media (max-width: 640px) {
+
+    body[data-page="contactos"] .container {
+        width: calc(100% - 34px);
+    }
+
+    body[data-page="contactos"] .section-pad {
+        padding: 64px 0;
+    }
+
+    body[data-page="contactos"] .header-inner {
+        min-height: 74px;
+    }
+
+    body[data-page="contactos"] .brand {
+        flex: 0 0 116px;
+        width: 116px;
+    }
+
+    body[data-page="contactos"] .brand img {
+        height: 61px;
+    }
+
+    body[data-page="contactos"] .main-nav {
+        padding-right: 17px;
+        padding-left: 17px;
+    }
+
+    body[data-page="contactos"] .contact-hero {
+        padding: 45px 0 55px;
+    }
+
+    body[data-page="contactos"] .contact-hero h1 {
+        font-size: clamp(2.5rem, 10.5vw, 3.5rem);
+    }
+
+    body[data-page="contactos"] .contact-hero .hero-lead {
+        font-size: .92rem;
+    }
+
+    body[data-page="contactos"] .contact-hero-photo {
+        height: 300px;
+        border-radius: 17px;
+    }
+
+    body[data-page="contactos"] .contact-intro h2,
+    body[data-page="contactos"] .contact-final h2 {
+        font-size: clamp(2rem, 9vw, 2.7rem);
+    }
+
+    body[data-page="contactos"] .contact-topics .section-heading {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    body[data-page="contactos"] .contact-topics .section-heading h2 {
+        font-size: clamp(2rem, 9vw, 2.7rem);
+    }
+
+    body[data-page="contactos"] .contact-topics-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    body[data-page="contactos"] .contact-topic-card {
+        padding: 25px 23px;
+    }
+
+    body[data-page="contactos"] .contact-whatsapp-section {
+        padding-top: 0;
+    }
+
+    body[data-page="contactos"] .contact-whatsapp-panel {
+        padding: 33px 23px;
+        border-radius: 20px;
+    }
+
+    body[data-page="contactos"] .contact-whatsapp-copy h2 {
+        font-size: 2rem;
+    }
+
+    body[data-page="contactos"] .contact-whatsapp-decoration span {
+        font-size: 4.5rem;
+    }
+
+    body[data-page="contactos"] .footer-main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px 22px;
+    }
+
+    body[data-page="contactos"] .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    body[data-page="contactos"] .footer-brand img {
+        width: 165px;
+    }
+
+    body[data-page="contactos"] .footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+}
+
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    body[data-page="contactos"] *,
+    body[data-page="contactos"] *::before,
+    body[data-page="contactos"] *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+    }
+
+}
+
+/* ==========================================
+   REDES SOCIAIS
+========================================== */
+
+body[data-page="contactos"] .contact-social-section {
+    background: var(--cream);
+}
+
+body[data-page="contactos"] .contact-social-heading {
+    max-width: 720px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+body[data-page="contactos"] .contact-social-heading h2 {
+    margin: 0 0 18px;
+    font-size: clamp(2.1rem, 3.5vw, 3.1rem);
+    line-height: 1.15;
+}
+
+body[data-page="contactos"] .contact-social-heading > p:last-child {
+    max-width: 570px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: .9rem;
+    line-height: 1.85;
+}
+
+
+/* GRELHA */
+
+body[data-page="contactos"] .contact-social-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+
+/* CARTÕES */
+
+body[data-page="contactos"] .contact-social-card {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    min-width: 0;
+    padding: 30px;
+
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    background: var(--paper);
+
+    box-shadow: 0 7px 25px rgba(31, 16, 16, .035);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
+}
+
+body[data-page="contactos"] .contact-social-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+    border-color: #d8b9b5;
+}
+
+
+/* ÍCONES */
+
+body[data-page="contactos"] .contact-social-icon {
+    width: 68px;
+    height: 68px;
+    flex: 0 0 68px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 20px;
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+body[data-page="contactos"] .instagram-icon {
+    color: var(--brand-red);
+    background: #f5e9e6;
+}
+
+body[data-page="contactos"] .facebook-icon {
+    color: #fff;
+    background: #31527b;
+    font-family: Arial, sans-serif;
+}
+
+
+/* INFORMAÇÃO */
+
+body[data-page="contactos"] .contact-social-info {
+    min-width: 0;
+}
+
+body[data-page="contactos"] .contact-social-label {
+    color: var(--brand-red);
+    font-size: .62rem;
+    font-weight: 900;
+    letter-spacing: .12em;
+}
+
+body[data-page="contactos"] .contact-social-info h3 {
+    margin: 5px 0 7px;
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.5rem;
+}
+
+body[data-page="contactos"] .contact-social-info p {
+    margin: 0 0 13px;
+    color: var(--muted);
+    font-size: .8rem;
+    line-height: 1.65;
+}
+
+body[data-page="contactos"] .contact-social-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--brand-red);
+    font-size: .78rem;
+    font-weight: 900;
+}
+
+body[data-page="contactos"] .contact-social-link span {
+    transition: transform .2s ease;
+}
+
+body[data-page="contactos"] .contact-social-card:hover
+.contact-social-link span {
+    transform: translate(3px, -3px);
+}
+
+
+/* NOTA FINAL */
+
+body[data-page="contactos"] .contact-social-note {
+    max-width: 680px;
+    margin: 35px auto 0;
+    color: var(--muted);
+    font-size: .82rem;
+    line-height: 1.8;
+    text-align: center;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 640px) {
+
+    body[data-page="contactos"] .contact-social-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    body[data-page="contactos"] .contact-social-card {
+        gap: 17px;
+        padding: 23px 19px;
+    }
+
+    body[data-page="contactos"] .contact-social-icon {
+        width: 58px;
+        height: 58px;
+        flex-basis: 58px;
+        border-radius: 16px;
+        font-size: 2.1rem;
+    }
+
+    body[data-page="contactos"] .contact-social-info h3 {
+        font-size: 1.3rem;
+    }
+
+}
+
+.contact-email {
+    display: inline-block;
+    margin-top: 12px;
+    color: #8f1717;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-email:hover {
+    color: #a52321;
+    text-decoration: underline;
+}

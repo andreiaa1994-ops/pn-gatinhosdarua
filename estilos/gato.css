@@ -1,0 +1,502 @@
+
+/* =========================================
+   PÁGINA INDIVIDUAL DO GATO
+========================================= */
+
+body[data-page="adocao"] {
+    background: #fffefd;
+    color: #171416;
+}
+
+body[data-page="adocao"] .container {
+    width: min(1500px, calc(100% - 48px));
+    max-width: none;
+    margin-inline: auto;
+}
+
+.cat-profile {
+    padding: 45px 0 85px;
+    background: #fbf8f5;
+}
+
+/* Voltar à adoção */
+.back-to-adoption {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 35px;
+    color: #746a69;
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.back-to-adoption:hover {
+    color: #8f1717;
+}
+
+/* Grelha principal */
+.profile-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: start;
+    gap: 65px;
+}
+
+/* =========================================
+   GALERIA
+========================================= */
+
+.profile-gallery {
+    min-width: 0;
+}
+
+
+.profile-main-image {
+    position: relative;
+    height: auto;
+    overflow: hidden;
+    border-radius: 22px;
+    background: #eee5df;
+    box-shadow: 0 20px 55px rgba(42, 19, 19, 0.12);
+}
+
+.profile-main-image > img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: initial;
+    object-position: center;
+}
+
+
+.profile-status {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 9px 16px;
+    border-radius: 30px;
+    background: #fffefd;
+    color: #8f1717;
+    font-size: 0.8rem;
+    font-weight: 700;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Miniaturas */
+.profile-thumbnails {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-top: 15px;
+}
+
+.profile-thumbnail {
+    height: 115px;
+    padding: 0;
+    overflow: hidden;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    background: #eee5df;
+    cursor: pointer;
+    transition: border-color 0.2s ease, opacity 0.2s ease;
+}
+
+.profile-thumbnail img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-thumbnail:hover {
+    opacity: 0.85;
+}
+
+.profile-thumbnail.active {
+    border-color: #8f1717;
+}
+
+/* =========================================
+   INFORMAÇÃO DO GATO
+========================================= */
+
+.profile-information {
+    padding-top: 15px;
+}
+
+.profile-information .section-eyebrow,
+.story-container .section-eyebrow,
+.care-heading .section-eyebrow,
+.cat-final-cta .section-eyebrow {
+    display: inline-block;
+    margin-bottom: 17px;
+    color: #8f1717;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.profile-information h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(3rem, 5vw, 4.5rem);
+    font-weight: 500;
+    line-height: 1.1;
+    color: #171416;
+    margin: 0 0 20px;
+}
+
+.profile-intro {
+    color: #746a69;
+    font-size: 1.05rem;
+    line-height: 1.85;
+    margin: 0 0 30px;
+}
+
+/* Características */
+.profile-facts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 30px;
+}
+
+.profile-fact {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 18px;
+    border: 1px solid #e7deda;
+    border-radius: 13px;
+    background: #fffefd;
+}
+
+.fact-label {
+    color: #8b7d7b;
+    font-size: 0.8rem;
+}
+
+.profile-fact strong {
+    color: #292323;
+    font-size: 0.95rem;
+    font-weight: 650;
+}
+
+/* Botão de adoção */
+.profile-adopt-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 16px 24px;
+    border: 0;
+    border-radius: 7px;
+    background: #8f1717;
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.profile-adopt-button:hover {
+    background: #701111;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.profile-note {
+    max-width: 480px;
+    margin: 17px 0 0;
+    color: #8b7d7b;
+    font-size: 0.82rem;
+    line-height: 1.7;
+}
+
+/* =========================================
+   HISTÓRIA
+========================================= */
+
+.cat-story-section {
+    padding: 85px 0;
+    background: #fffefd;
+}
+
+.story-container {
+    max-width: 850px !important;
+    text-align: center;
+}
+
+.story-container h2,
+.care-heading h2,
+.cat-final-cta h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.1rem, 3.5vw, 3rem);
+    font-weight: 500;
+    line-height: 1.2;
+    color: #171416;
+    margin: 0 0 25px;
+}
+
+.story-container h2 span {
+    color: #8f1717;
+    font-style: italic;
+}
+
+.cat-story-text {
+    color: #746a69;
+    font-size: 1.02rem;
+    line-height: 1.95;
+    text-align: left;
+}
+
+.cat-story-text p {
+    margin: 0 0 18px;
+}
+
+/* =========================================
+   SAÚDE E CUIDADOS
+========================================= */
+
+.cat-care-section {
+    padding: 85px 0 90px;
+    background: #fbf8f5;
+}
+
+.care-heading {
+    max-width: 750px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.care-heading h2 {
+    margin-bottom: 17px;
+}
+
+.care-heading p {
+    color: #746a69;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.care-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.care-card {
+    padding: 27px 23px;
+    border: 1px solid #e7deda;
+    border-radius: 17px;
+    background: #fffefd;
+    box-shadow: 0 8px 25px rgba(42, 19, 19, 0.05);
+}
+
+.care-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    margin-bottom: 18px;
+    border-radius: 50%;
+    background: #f5efeb;
+    color: #8f1717;
+    font-size: 1.2rem;
+}
+
+.care-card h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #171416;
+    margin: 0 0 12px;
+}
+
+.care-card p {
+    color: #746a69;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.care-disclaimer {
+    max-width: 900px;
+    margin: 25px auto 0;
+    color: #8b7d7b;
+    font-size: 0.82rem;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* =========================================
+   CHAMADA FINAL
+========================================= */
+
+.cat-final-cta {
+    padding: 85px 20px;
+    text-align: center;
+    background: #fffefd;
+}
+
+.cat-final-cta .container {
+    max-width: 800px;
+}
+
+.cat-final-cta h2 {
+    margin-bottom: 18px;
+}
+
+.cat-final-cta p {
+    max-width: 650px;
+    margin: 0 auto 28px;
+    color: #746a69;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+/* Gato não encontrado */
+.cat-not-found {
+    padding: 100px 0;
+    text-align: center;
+    background: #fbf8f5;
+}
+
+.cat-not-found h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    font-weight: 500;
+}
+
+.cat-not-found p {
+    color: #746a69;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .profile-grid {
+        gap: 35px;
+    }
+
+    .profile-main-image {
+        height: 440px;
+    }
+
+    .care-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 850px) {
+
+    .cat-profile {
+        padding: 35px 0 65px;
+    }
+
+    .profile-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .profile-main-image {
+        height: 450px;
+    }
+
+    .profile-information {
+        padding-top: 0;
+    }
+
+    .cat-story-section,
+    .cat-care-section,
+    .cat-final-cta {
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+}
+
+@media (max-width: 640px) {
+
+    body[data-page="adocao"] .container {
+        width: calc(100% - 34px);
+    }
+
+    .cat-profile {
+        padding: 28px 0 55px;
+    }
+
+    .back-to-adoption {
+        margin-bottom: 25px;
+        font-size: 0.85rem;
+    }
+
+    .profile-main-image {
+        height: 330px;
+        border-radius: 16px;
+    }
+
+    .profile-thumbnails {
+        gap: 9px;
+        margin-top: 10px;
+    }
+
+    .profile-thumbnail {
+        height: 85px;
+        border-radius: 9px;
+    }
+
+    .profile-information h1 {
+        font-size: 3rem;
+    }
+
+    .profile-intro {
+        font-size: 0.97rem;
+    }
+
+    .profile-facts {
+        gap: 10px;
+    }
+
+    .profile-fact {
+        padding: 14px;
+    }
+
+    .profile-adopt-button {
+        width: 100%;
+        padding: 15px 18px;
+    }
+
+    .cat-story-section,
+    .cat-care-section,
+    .cat-final-cta {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    .story-container h2,
+    .care-heading h2,
+    .cat-final-cta h2 {
+        font-size: 2.1rem;
+    }
+
+    .cat-story-text {
+        font-size: 0.96rem;
+    }
+
+    .care-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .care-card {
+        padding: 22px;
+    }
+}

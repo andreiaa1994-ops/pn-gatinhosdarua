@@ -1,0 +1,580 @@
+
+/* =========================================
+   PÁGINA DE ADOÇÃO
+========================================= */
+
+body[data-page="adocao"] {
+    background: #fffefd;
+    color: #171416;
+}
+
+/* Largura do conteúdo */
+body[data-page="adocao"] .container {
+    width: min(1740px, calc(100% - 48px));
+    max-width: none;
+    margin-inline: auto;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.adoption-hero {
+    background: #fbf8f5;
+    padding: 75px 0 85px;
+}
+
+.adoption-hero-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.adoption-hero-text {
+    max-width: 650px;
+}
+
+.section-eyebrow {
+    display: inline-block;
+    color: #8f1717;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.adoption-hero h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+    font-weight: 500;
+    line-height: 1.12;
+    margin: 0 0 25px;
+    color: #171416;
+}
+
+.adoption-hero h1 em {
+    color: #8f1717;
+    font-style: italic;
+}
+
+.adoption-hero-text p {
+    color: #625756;
+    font-size: 1.08rem;
+    line-height: 1.85;
+    max-width: 570px;
+    margin-bottom: 32px;
+}
+
+.adoption-hero-image {
+    height: 470px;
+    overflow: hidden;
+    border-radius: 22px;
+    box-shadow: 0 20px 55px rgba(42, 19, 19, 0.12);
+}
+
+.adoption-hero-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* Botão principal */
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    padding: 15px 25px;
+    border-radius: 7px;
+    background: #8f1717;
+    color: #fff;
+    font-size: 0.94rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.btn-primary:hover {
+    background: #701111;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   INTRODUÇÃO
+========================================= */
+
+.adoption-intro {
+    padding: 85px 20px 65px;
+    text-align: center;
+}
+
+.adoption-intro .container {
+    max-width: 850px;
+}
+
+.adoption-intro h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 500;
+    margin: 0 0 20px;
+    color: #171416;
+}
+
+.adoption-intro p {
+    color: #746a69;
+    font-size: 1.02rem;
+    line-height: 1.9;
+    margin: 0 auto;
+    max-width: 780px;
+}
+
+/* =========================================
+   LISTAGEM DE GATOS
+========================================= */
+
+.adoption-listing {
+    padding: 75px 0 95px;
+    background: #fbf8f5;
+}
+
+.section-pad {
+    padding-top: 85px;
+    padding-bottom: 90px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 35px;
+    margin-bottom: 42px;
+}
+
+.section-heading h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 500;
+    color: #171416;
+    margin: 0;
+}
+
+.section-heading p {
+    max-width: 390px;
+    color: #746a69;
+    line-height: 1.8;
+    margin: 0 0 5px;
+}
+
+/* Grelha dos cartões */
+.cats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1500px;
+    margin: 0 auto;
+    align-items: stretch;
+}
+
+/* Cartão individual */
+.cat-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 0;
+    overflow: hidden;
+    background: #fffefd;
+    border: 1px solid #e7deda;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(42, 19, 19, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cat-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 38px rgba(42, 19, 19, 0.12);
+}
+
+/* Fotografia */
+.cat-card-image {
+    display: block;
+    position: relative;
+    height: 230px;
+    flex: 0 0 230px;
+    overflow: hidden;
+    background: #eee5df;
+}
+
+.cat-card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.5s ease;
+}
+
+.cat-card:hover .cat-card-image img {
+    transform: scale(1.02);
+}
+/* Etiqueta de disponibilidade */
+.cat-status {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    display: inline-block;
+    padding: 8px 13px;
+    border-radius: 30px;
+    background: #fffefd;
+    color: #8f1717;
+    font-size: 0.76rem;
+    font-weight: 700;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Conteúdo do cartão */
+.cat-card-content {
+    padding: 23px 24px 25px;
+}
+
+.cat-card-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 13px;
+}
+
+.cat-card-title h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.75rem;
+    font-weight: 500;
+    color: #171416;
+    margin: 0;
+}
+
+.cat-gender {
+    color: #8f1717;
+    font-size: 0.82rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.cat-description {
+    min-height: 75px;
+    color: #746a69;
+    font-size: 0.94rem;
+    line-height: 1.7;
+    margin: 0 0 20px;
+}
+
+/* Características */
+.cat-details {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 16px 0;
+    margin-bottom: 17px;
+    border-top: 1px solid #eee7e3;
+    border-bottom: 1px solid #eee7e3;
+}
+
+.cat-details span {
+    color: #746a69;
+    font-size: 0.86rem;
+}
+
+.cat-details strong {
+    color: #292323;
+    font-weight: 600;
+}
+
+/* Link do cartão */
+.cat-card-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    padding: 13px 17px;
+    border: 1px solid #8f1717;
+    border-radius: 7px;
+    color: #8f1717;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.25s ease, color 0.25s ease;
+}
+
+.cat-card-button:hover {
+    background: #8f1717;
+    color: #fff;
+}
+
+/* =========================================
+   SECÇÃO FINAL
+========================================= */
+
+.adoption-bottom {
+    padding: 75px 0;
+    background: #fffefd;
+}
+
+.adoption-bottom-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 45px 50px;
+    background: #f5efeb;
+    border-radius: 20px;
+}
+
+.adoption-bottom-inner > div {
+    max-width: 760px;
+}
+
+.adoption-bottom h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.9rem, 3vw, 2.7rem);
+    font-weight: 500;
+    line-height: 1.2;
+    color: #171416;
+    margin: 0 0 17px;
+}
+
+.adoption-bottom p {
+    color: #746a69;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .adoption-hero-inner {
+        gap: 35px;
+    }
+
+    .adoption-hero-image {
+        height: 410px;
+    }
+
+    .cats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+    .cat-card-image {
+        height: 245px;
+    }
+}
+
+@media (max-width: 850px) {
+
+    .adoption-hero {
+        padding: 55px 0 65px;
+    }
+
+    .adoption-hero-inner {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .adoption-hero-text {
+        max-width: 100%;
+    }
+
+    .adoption-hero-image {
+        height: 390px;
+    }
+
+    .section-heading {
+        align-items: start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .section-heading p {
+        max-width: 600px;
+    }
+
+    .adoption-bottom-inner {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 35px;
+    }
+}
+
+@media (max-width: 640px) {
+
+    body[data-page="adocao"] .container {
+        width: calc(100% - 34px);
+    }
+
+    .adoption-hero {
+        padding: 45px 0 50px;
+    }
+
+    .adoption-hero h1 {
+        font-size: 2.65rem;
+    }
+
+    .adoption-hero-text p {
+        font-size: 0.98rem;
+    }
+
+    .adoption-hero-image {
+        height: 290px;
+        border-radius: 16px;
+    }
+
+    .adoption-intro {
+        padding: 60px 10px 45px;
+    }
+
+    .adoption-intro h2 {
+        font-size: 2.1rem;
+    }
+
+    .adoption-intro p {
+        font-size: 0.95rem;
+    }
+
+    .adoption-listing {
+        padding: 55px 0 65px;
+    }
+
+    .section-pad {
+        padding-top: 55px;
+        padding-bottom: 65px;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 2.15rem;
+    }
+
+    .cats-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .cat-card-image {
+        height: 250px;
+    }
+
+    .cat-card-content {
+        padding: 21px;
+    }
+
+    .cat-description {
+        min-height: auto;
+    }
+
+    .adoption-bottom {
+        padding: 55px 0;
+    }
+
+    .adoption-bottom-inner {
+        padding: 28px 23px;
+        border-radius: 15px;
+    }
+
+    .adoption-bottom h2 {
+        font-size: 2rem;
+    }
+}
+
+
+/* ==========================================
+   PAGINAÇÃO DOS GATOS
+========================================== */
+
+.cat-card-hidden {
+    display: none !important;
+}
+
+.cats-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 45px;
+    flex-wrap: wrap;
+}
+
+.cats-pagination button {
+    width: 42px;
+    height: 42px;
+    border: 1px solid #e7deda;
+    border-radius: 50%;
+    background-color: #fffefd;
+    color: #171416;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.cats-pagination button:hover:not(:disabled) {
+    background-color: #8f1717;
+    color: #fff;
+    border-color: #8f1717;
+}
+
+.cats-pagination button.active {
+    background-color: #8f1717;
+    color: #fff;
+    border-color: #8f1717;
+}
+
+.cats-pagination button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.cats-pagination .pagination-arrow {
+    font-size: 23px;
+    line-height: 1;
+}
+
+@media (max-width: 576px) {
+
+    .cats-pagination {
+        gap: 7px;
+        margin-top: 30px;
+    }
+
+    .cats-pagination button {
+        width: 36px;
+        height: 36px;
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVIDADE — PÁGINA DE ADOÇÃO
+========================================== */
+
+@media (max-width: 1050px) {
+    .cats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .cats-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+

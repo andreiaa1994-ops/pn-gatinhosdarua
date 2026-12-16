@@ -1,0 +1,1687 @@
+/* ==========================================
+   PN_GATINHOS DA RUA
+   PÁGINA COMO AJUDAR
+   Identidade visual da página inicial
+========================================== */
+
+/* PALETA */
+
+body[data-page="ajudar"] {
+    --green-900: #171416;
+    --green-800: #8f1717;
+    --green-700: #8f1717;
+    --green-500: #a52321;
+    --green-100: #f5efeb;
+
+    --cream: #fbf8f5;
+    --paper: #fffefd;
+    --sand: #e7deda;
+
+    --peach: #a52321;
+    --peach-dark: #8f1717;
+
+    --lilac: #f5efeb;
+    --ink: #171416;
+    --muted: #746a69;
+    --line: #e7deda;
+
+    --shadow: 0 20px 55px rgba(42, 19, 19, .12);
+    --radius: 22px;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* TIPOGRAFIA */
+
+body[data-page="ajudar"] h1,
+body[data-page="ajudar"] h2,
+body[data-page="ajudar"] h3 {
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+body[data-page="ajudar"] h1 em,
+body[data-page="ajudar"] h2 em {
+    color: var(--brand-red, #8f1717);
+}
+
+/* CABEÇALHO */
+
+body[data-page="ajudar"] .site-header {
+    background: rgba(255, 254, 253, .97);
+    border-bottom: 1px solid rgba(143, 23, 23, .10);
+}
+
+body[data-page="ajudar"] .header-inner {
+    min-height: 91px;
+}
+
+body[data-page="ajudar"] .brand {
+    flex: 0 0 175px;
+    width: 175px;
+}
+
+body[data-page="ajudar"] .brand img {
+    width: 100%;
+    height: 90px;
+    object-fit: contain;
+}
+
+body[data-page="ajudar"] .main-nav>a {
+    color: #342b2b;
+    font-size: .79rem;
+    font-weight: 750;
+}
+
+body[data-page="ajudar"] .main-nav>a:hover,
+body[data-page="ajudar"] .main-nav>a[aria-current="page"] {
+    color: #8f1717;
+}
+
+body[data-page="ajudar"] .main-nav>a:not(.nav-cta)::after {
+    background: #8f1717;
+}
+
+body[data-page="ajudar"] .main-nav .nav-cta {
+    color: #fff;
+    background: #8f1717;
+    border: 1px solid #8f1717;
+    border-radius: 999px;
+}
+
+body[data-page="ajudar"] .main-nav .nav-cta:hover {
+    background: #701111;
+}
+
+body[data-page="ajudar"] .menu-toggle {
+    border-radius: 50%;
+    background: #fbf8f5;
+}
+
+/* HERO */
+
+body[data-page="ajudar"] .page-hero {
+    padding: 70px 0 85px;
+    background:
+        radial-gradient(circle at 85% 20%,
+            rgba(143, 23, 23, .055),
+            transparent 27%),
+        #fbf8f5;
+}
+
+body[data-page="ajudar"] .page-hero-grid {
+    grid-template-columns: 1fr .85fr;
+    gap: 65px;
+}
+
+body[data-page="ajudar"] .page-hero-grid h1 {
+    max-width: 680px;
+    font-size: clamp(2.8rem, 5vw, 4.4rem);
+    line-height: 1.06;
+    letter-spacing: -.055em;
+}
+
+body[data-page="ajudar"] .page-hero-grid h1 em {
+    color: #8f1717;
+}
+
+body[data-page="ajudar"] .page-hero-grid .hero-lead {
+    max-width: 585px;
+    color: #625756;
+    font-size: .96rem;
+    line-height: 1.85;
+}
+
+body[data-page="ajudar"] .page-hero-art {
+    overflow: hidden;
+    border-radius: 22px;
+    background: #f5efeb;
+    box-shadow: var(--shadow);
+    transform: none;
+}
+
+body[data-page="ajudar"] .page-hero-art img {
+    width: 100%;
+    aspect-ratio: 1.15 / 1;
+    object-fit: cover;
+}
+
+/* ETIQUETAS */
+
+body[data-page="ajudar"] .eyebrow {
+    color: #8f1717;
+}
+
+body[data-page="ajudar"] .eyebrow-paw {
+    color: #8f1717;
+    border-color: #ead6d3;
+    background: #fff8f6;
+}
+
+/* BOTÕES */
+
+body[data-page="ajudar"] .button-primary {
+    color: #fff;
+    background: #8f1717;
+    border-color: #8f1717;
+    box-shadow: 0 9px 18px rgba(143, 23, 23, .15);
+}
+
+body[data-page="ajudar"] .button-primary:hover {
+    background: #701111;
+    border-color: #701111;
+}
+
+body[data-page="ajudar"] .button-outline {
+    color: #171416;
+    border-color: #d5c7c2;
+    background: transparent;
+}
+
+body[data-page="ajudar"] .button-outline:hover {
+    color: #8f1717;
+    border-color: #8f1717;
+    background: #fff;
+}
+
+/* FORMAS DE AJUDAR */
+
+body[data-page="ajudar"] .section-soft {
+    background: #f5efeb;
+}
+
+body[data-page="ajudar"] .help-options-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+body[data-page="ajudar"] .help-option {
+    position: relative;
+    display: flex;
+    min-height: 330px;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 25px 23px 26px;
+    border: 1px solid #e7deda;
+    border-radius: 22px;
+    background: #fffefd;
+    box-shadow: 0 7px 25px rgba(31, 16, 16, .035);
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+body[data-page="ajudar"] .help-option:hover {
+    box-shadow: var(--shadow);
+    transform: translateY(-5px);
+}
+
+body[data-page="ajudar"] .option-number {
+    position: absolute;
+    top: 20px;
+    right: 21px;
+    color: #8f1717;
+    font-family: Georgia, serif;
+    font-size: .85rem;
+    font-weight: 800;
+}
+
+body[data-page="ajudar"] .option-icon {
+    display: flex;
+    width: 100%;
+    height: 175px;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin-bottom: 21px;
+    color: #8f1717;
+    border-radius: 14px;
+    background: #f5efeb;
+}
+
+/* Fotografias dentro dos cartões */
+
+body[data-page="ajudar"] .option-icon img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .45s ease;
+}
+
+body[data-page="ajudar"] .help-option:hover .option-icon img {
+    transform: scale(1.05);
+}
+
+body[data-page="ajudar"] .help-option h3 {
+    margin-bottom: 11px;
+    color: #171416;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.4rem;
+    line-height: 1.2;
+}
+
+body[data-page="ajudar"] .help-option p {
+    flex-grow: 1;
+    min-height: 0;
+    margin-bottom: 19px;
+    color: #746a69;
+    font-size: .83rem;
+    line-height: 1.75;
+}
+
+body[data-page="ajudar"] .help-option .text-link {
+    margin-top: auto;
+    color: #8f1717;
+    font-size: .8rem;
+}
+
+body[data-page="ajudar"] .help-option .text-link:hover {
+    color: #701111;
+}
+
+/* BANNER DE PARTICIPAÇÃO */
+
+body[data-page="ajudar"] .help-banner {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    min-height: 400px;
+    overflow: hidden;
+    border-radius: 28px;
+    background: #8f1717;
+}
+
+body[data-page="ajudar"] .help-banner-art {
+    min-height: 360px;
+    padding: 0;
+    background: #f5efeb;
+}
+
+body[data-page="ajudar"] .help-banner-art img {
+    width: 100%;
+    height: 100%;
+    max-height: none;
+    object-fit: cover;
+}
+
+body[data-page="ajudar"] .help-banner-copy {
+    align-self: center;
+    padding: 45px clamp(30px, 5vw, 65px);
+}
+
+body[data-page="ajudar"] .help-banner-copy .eyebrow {
+    color: rgba(255, 255, 255, .77);
+}
+
+body[data-page="ajudar"] .help-banner-copy h2 {
+    color: #fff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 3.4vw, 3.1rem);
+    line-height: 1.13;
+}
+
+body[data-page="ajudar"] .help-banner-copy h2 em {
+    color: #fff;
+}
+
+body[data-page="ajudar"] .help-banner-copy>p:not(.eyebrow) {
+    color: rgba(255, 255, 255, .83);
+    font-size: .89rem;
+    line-height: 1.8;
+}
+
+body[data-page="ajudar"] .help-banner-copy .button-light {
+    color: #8f1717;
+    border-color: #fff;
+    background: #fff;
+}
+
+/* RODAPÉ */
+
+body[data-page="ajudar"] .site-footer {
+    padding-top: 55px;
+    color: #fff;
+    background: #171416;
+}
+
+body[data-page="ajudar"] .footer-main {
+    grid-template-columns: 1.35fr .72fr .72fr 1fr;
+    gap: 42px;
+}
+
+body[data-page="ajudar"] .footer-brand img {
+    width: 190px;
+    padding: 5px;
+    border-radius: 12px;
+    background: #fff;
+}
+
+body[data-page="ajudar"] .footer-brand p,
+body[data-page="ajudar"] .footer-contact p {
+    color: rgba(255, 255, 255, .65);
+}
+
+body[data-page="ajudar"] .footer-links h2,
+body[data-page="ajudar"] .footer-contact h2 {
+    color: #fff;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+body[data-page="ajudar"] .footer-links a {
+    color: rgba(255, 255, 255, .68);
+}
+
+body[data-page="ajudar"] .footer-links a:hover {
+    color: #f0b7b3;
+}
+
+body[data-page="ajudar"] .footer-paw {
+    color: #e75955;
+}
+
+body[data-page="ajudar"] .footer-bottom {
+    border-color: rgba(255, 255, 255, .13);
+    color: rgba(255, 255, 255, .52);
+}
+
+/* TABLETS */
+
+@media (max-width: 1100px) {
+    body[data-page="ajudar"] .page-hero-grid {
+        gap: 35px;
+    }
+
+    body[data-page="ajudar"] .help-options-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    body[data-page="ajudar"] .footer-main {
+        grid-template-columns: 1.2fr .8fr .8fr;
+    }
+}
+
+/* TELEMÓVEIS */
+
+@media (max-width: 850px) {
+    body[data-page="ajudar"] .page-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    body[data-page="ajudar"] .page-hero-art {
+        width: min(100%, 530px);
+        margin: 0 auto;
+    }
+
+    body[data-page="ajudar"] .help-banner {
+        grid-template-columns: 1fr;
+    }
+
+    body[data-page="ajudar"] .help-banner-art {
+        min-height: 260px;
+        max-height: 280px;
+    }
+
+    body[data-page="ajudar"] .help-banner-copy {
+        padding: 35px 28px;
+    }
+
+    body[data-page="ajudar"] .footer-main {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    body[data-page="ajudar"] .footer-contact {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 560px) {
+    body[data-page="ajudar"] .page-hero {
+        padding-top: 42px;
+        padding-bottom: 52px;
+    }
+
+    body[data-page="ajudar"] .page-hero-grid h1 {
+        font-size: clamp(2.45rem, 11vw, 3.5rem);
+    }
+
+    body[data-page="ajudar"] .help-options-grid {
+        grid-template-columns: 1fr;
+    }
+
+    body[data-page="ajudar"] .help-option {
+        min-height: 0;
+        padding: 23px;
+    }
+
+    body[data-page="ajudar"] .option-icon {
+        height: 210px;
+    }
+
+    body[data-page="ajudar"] .help-banner-copy {
+        padding: 33px 23px 28px;
+    }
+
+    body[data-page="ajudar"] .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    body[data-page="ajudar"] .footer-contact {
+        grid-column: 1 / -1;
+    }
+}
+
+
+/* ==========================================
+   CORREÇÕES DE ESTRUTURA - COMO AJUDAR
+========================================== */
+
+/* CABEÇALHO E LOGÓTIPO */
+
+body[data-page="ajudar"] .site-header {
+    position: relative;
+    z-index: 100;
+    width: 100%;
+}
+
+body[data-page="ajudar"] .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 90px;
+    gap: 30px;
+}
+
+body[data-page="ajudar"] .brand {
+    display: flex;
+    flex: 0 0 160px;
+    width: 160px;
+    max-width: 160px;
+    align-items: center;
+}
+
+body[data-page="ajudar"] .brand img {
+    display: block;
+    width: 100%;
+    max-width: 160px;
+    height: 75px;
+    object-fit: contain;
+}
+
+/* HERO */
+
+body[data-page="ajudar"] .help-hero {
+    padding: 75px 0;
+    background: #fbf8f5;
+}
+
+body[data-page="ajudar"] .help-hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 60px;
+}
+
+body[data-page="ajudar"] .help-hero-copy h1 {
+    max-width: 650px;
+    margin: 20px 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.8rem, 5vw, 4.3rem);
+    line-height: 1.08;
+    letter-spacing: -0.04em;
+}
+
+body[data-page="ajudar"] .help-hero-copy h1 em {
+    color: #8f1717;
+}
+
+body[data-page="ajudar"] .help-hero-copy .hero-lead {
+    max-width: 570px;
+    color: #625756;
+    line-height: 1.85;
+}
+
+body[data-page="ajudar"] .help-hero-photo {
+    position: relative;
+    width: 100%;
+    height: 440px;
+    overflow: hidden;
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+}
+
+body[data-page="ajudar"] .help-hero-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+body[data-page="ajudar"] .help-hero-label {
+    position: absolute;
+    right: 18px;
+    bottom: 18px;
+    left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 18px 22px;
+    border-radius: 13px;
+    background: rgba(255, 254, 253, .94);
+    color: #171416;
+}
+
+/* NOTA DO HERO */
+
+body[data-page="ajudar"] .help-hero-note {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 30px;
+    color: #8f1717;
+}
+
+body[data-page="ajudar"] .help-hero-note p {
+    margin: 0;
+    color: #625756;
+    line-height: 1.6;
+}
+
+/* FORMAS DE AJUDAR */
+
+body[data-page="ajudar"] .help-options-section {
+    background: #fffefd;
+}
+
+body[data-page="ajudar"] .help-options-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+body[data-page="ajudar"] .help-option {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid #e7deda;
+    border-radius: 20px;
+    background: #fffefd;
+    box-shadow: 0 7px 25px rgba(31, 16, 16, .04);
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+body[data-page="ajudar"] .help-option:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+/* Fotografias dos cartões */
+
+body[data-page="ajudar"] .help-option-photo {
+    width: 100%;
+    height: 215px;
+    overflow: hidden;
+    background: #f5efeb;
+}
+
+body[data-page="ajudar"] .help-option-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .4s ease;
+}
+
+body[data-page="ajudar"] .help-option:hover .help-option-photo img {
+    transform: scale(1.04);
+}
+
+/* Conteúdo dos cartões */
+
+body[data-page="ajudar"] .help-option-content {
+    position: relative;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 25px;
+}
+
+body[data-page="ajudar"] .help-option-content h3 {
+    margin: 8px 0 12px;
+    color: #171416;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.4rem;
+    line-height: 1.25;
+}
+
+body[data-page="ajudar"] .help-option-content p {
+    flex: 1;
+    margin-bottom: 20px;
+    color: #746a69;
+    font-size: .88rem;
+    line-height: 1.75;
+}
+
+body[data-page="ajudar"] .option-number {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    color: #8f1717;
+    font-family: Georgia, serif;
+    font-weight: 700;
+}
+
+/* CABEÇALHO DA SECÇÃO */
+
+body[data-page="ajudar"] .section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+body[data-page="ajudar"] .section-heading h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    line-height: 1.1;
+}
+
+body[data-page="ajudar"] .section-heading h2 em {
+    color: #8f1717;
+}
+
+body[data-page="ajudar"] .section-intro {
+    max-width: 420px;
+    color: #746a69;
+    line-height: 1.8;
+}
+
+/* MENSAGEM DE DESTAQUE */
+
+body[data-page="ajudar"] .help-message-section {
+    padding: 80px 0;
+    background: #f5efeb;
+}
+
+body[data-page="ajudar"] .help-message-grid {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+body[data-page="ajudar"] .help-message-photo {
+    height: 420px;
+    overflow: hidden;
+    border-radius: 22px;
+}
+
+body[data-page="ajudar"] .help-message-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+body[data-page="ajudar"] .help-message-copy h2 {
+    margin: 15px 0 22px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+}
+
+body[data-page="ajudar"] .help-message-copy h2 em {
+    color: #8f1717;
+}
+
+body[data-page="ajudar"] .help-message-copy>p:not(.eyebrow) {
+    color: #625756;
+    font-size: .92rem;
+    line-height: 1.85;
+}
+
+/* BANNER FINAL */
+
+body[data-page="ajudar"] .help-banner {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    min-height: 390px;
+    overflow: hidden;
+    border-radius: 25px;
+    background: #8f1717;
+}
+
+body[data-page="ajudar"] .help-banner-copy {
+    align-self: center;
+    padding: 45px;
+    color: white;
+}
+
+body[data-page="ajudar"] .help-banner-copy h2 {
+    color: white;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+}
+
+body[data-page="ajudar"] .help-banner-copy h2 em {
+    color: white;
+}
+
+body[data-page="ajudar"] .help-banner-copy>p:not(.eyebrow) {
+    color: rgba(255, 255, 255, .85);
+    line-height: 1.8;
+}
+
+body[data-page="ajudar"] .help-banner-photo {
+    min-height: 390px;
+    overflow: hidden;
+}
+
+body[data-page="ajudar"] .help-banner-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* RODAPÉ */
+
+body[data-page="ajudar"] .footer-brand img {
+    display: block;
+    width: 175px;
+    max-width: 100%;
+    height: auto;
+}
+
+body[data-page="ajudar"] .footer-message {
+    color: white;
+}
+
+body[data-page="ajudar"] .footer-message h2 {
+    color: white;
+}
+
+body[data-page="ajudar"] .footer-message p {
+    color: rgba(255, 255, 255, .7);
+}
+
+/* TABLETS */
+
+@media (max-width: 1000px) {
+
+    body[data-page="ajudar"] .help-hero-grid,
+    body[data-page="ajudar"] .help-message-grid {
+        gap: 35px;
+    }
+
+    body[data-page="ajudar"] .help-options-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    body[data-page="ajudar"] .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* TELEMÓVEIS */
+
+@media (max-width: 850px) {
+
+    body[data-page="ajudar"] .help-hero-grid,
+    body[data-page="ajudar"] .help-message-grid,
+    body[data-page="ajudar"] .help-banner {
+        grid-template-columns: 1fr;
+    }
+
+    body[data-page="ajudar"] .help-hero-photo {
+        height: 350px;
+    }
+
+    body[data-page="ajudar"] .help-message-photo {
+        height: 320px;
+    }
+
+    body[data-page="ajudar"] .help-banner-photo {
+        min-height: 260px;
+        max-height: 280px;
+    }
+
+    body[data-page="ajudar"] .help-banner-copy {
+        padding: 35px 28px;
+    }
+}
+
+/* TELEMÓVEIS PEQUENOS */
+
+@media (max-width: 560px) {
+    body[data-page="ajudar"] .brand {
+        flex-basis: 135px;
+        width: 135px;
+    }
+
+    body[data-page="ajudar"] .brand img {
+        max-width: 135px;
+        height: 65px;
+    }
+
+    body[data-page="ajudar"] .help-hero {
+        padding: 45px 0;
+    }
+
+    body[data-page="ajudar"] .help-hero-copy h1 {
+        font-size: clamp(2.4rem, 10vw, 3.2rem);
+    }
+
+    body[data-page="ajudar"] .help-hero-photo {
+        height: 290px;
+    }
+
+    body[data-page="ajudar"] .help-options-grid {
+        grid-template-columns: 1fr;
+    }
+
+    body[data-page="ajudar"] .help-option-photo {
+        height: 220px;
+    }
+
+    body[data-page="ajudar"] .help-message-section {
+        padding: 50px 0;
+    }
+
+    body[data-page="ajudar"] .help-message-photo {
+        height: 270px;
+    }
+
+    body[data-page="ajudar"] .help-banner-copy {
+        padding: 30px 23px;
+    }
+}
+
+/* ==========================================
+   CORREÇÕES DE ESTRUTURA - COMO AJUDAR
+========================================== */
+
+/* CABEÇALHO E LOGÓTIPO */
+
+body[data-page="ajudar"] .site-header {
+    position: relative;
+    z-index: 100;
+    width: 100%;
+}
+
+body[data-page="ajudar"] .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 90px;
+    gap: 30px;
+}
+
+body[data-page="ajudar"] .brand {
+    display: flex;
+    flex: 0 0 160px;
+    width: 160px;
+    max-width: 160px;
+    align-items: center;
+}
+
+body[data-page="ajudar"] .brand img {
+    display: block;
+    width: 100%;
+    max-width: 160px;
+    height: 75px;
+    object-fit: contain;
+}
+
+/* HERO */
+
+body[data-page="ajudar"] .help-hero {
+    padding: 75px 0;
+    background: #fbf8f5;
+}
+
+body[data-page="ajudar"] .help-hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 60px;
+}
+
+body[data-page="ajudar"] .help-hero-copy h1 {
+    max-width: 650px;
+    margin: 20px 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.8rem, 5vw, 4.3rem);
+    line-height: 1.08;
+    letter-spacing: -0.04em;
+}
+
+body[data-page="ajudar"] .help-hero-copy h1 em {
+    color: #8f1717;
+}
+
+body[data-page="ajudar"] .help-hero-copy .hero-lead {
+    max-width: 570px;
+    color: #625756;
+    line-height: 1.85;
+}
+
+body[data-page="ajudar"] .help-hero-photo {
+    position: relative;
+    width: 100%;
+    height: 440px;
+    overflow: hidden;
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+}
+
+body[data-page="ajudar"] .help-hero-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+body[data-page="ajudar"] .help-hero-label {
+    position: absolute;
+    right: 18px;
+    bottom: 18px;
+    left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 18px 22px;
+    border-radius: 13px;
+    background: rgba(255, 254, 253, .94);
+    color: #171416;
+}
+
+/* NOTA DO HERO */
+
+body[data-page="ajudar"] .help-hero-note {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 30px;
+    color: #8f1717;
+}
+
+body[data-page="ajudar"] .help-hero-note p {
+    margin: 0;
+    color: #625756;
+    line-height: 1.6;
+}
+
+/* FORMAS DE AJUDAR */
+
+body[data-page="ajudar"] .help-options-section {
+    background: #fffefd;
+}
+
+body[data-page="ajudar"] .help-options-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+body[data-page="ajudar"] .help-option {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid #e7deda;
+    border-radius: 20px;
+    background: #fffefd;
+    box-shadow: 0 7px 25px rgba(31, 16, 16, .04);
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+body[data-page="ajudar"] .help-option:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+/* Fotografias dos cartões */
+
+body[data-page="ajudar"] .help-option-photo {
+    width: 100%;
+    height: 215px;
+    overflow: hidden;
+    background: #f5efeb;
+}
+
+body[data-page="ajudar"] .help-option-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .4s ease;
+}
+
+body[data-page="ajudar"] .help-option:hover .help-option-photo img {
+    transform: scale(1.04);
+}
+
+/* Conteúdo dos cartões */
+
+body[data-page="ajudar"] .help-option-content {
+    position: relative;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 25px;
+}
+
+body[data-page="ajudar"] .help-option-content h3 {
+    margin: 8px 0 12px;
+    color: #171416;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.4rem;
+    line-height: 1.25;
+}
+
+body[data-page="ajudar"] .help-option-content p {
+    flex: 1;
+    margin-bottom: 20px;
+    color: #746a69;
+    font-size: .88rem;
+    line-height: 1.75;
+}
+
+body[data-page="ajudar"] .option-number {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    color: #8f1717;
+    font-family: Georgia, serif;
+    font-weight: 700;
+}
+
+/* CABEÇALHO DA SECÇÃO */
+
+body[data-page="ajudar"] .section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+body[data-page="ajudar"] .section-heading h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    line-height: 1.1;
+}
+
+body[data-page="ajudar"] .section-heading h2 em {
+    color: #8f1717;
+}
+
+body[data-page="ajudar"] .section-intro {
+    max-width: 420px;
+    color: #746a69;
+    line-height: 1.8;
+}
+
+/* MENSAGEM DE DESTAQUE */
+
+body[data-page="ajudar"] .help-message-section {
+    padding: 80px 0;
+    background: #f5efeb;
+}
+
+body[data-page="ajudar"] .help-message-grid {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+body[data-page="ajudar"] .help-message-photo {
+    height: 420px;
+    overflow: hidden;
+    border-radius: 22px;
+}
+
+body[data-page="ajudar"] .help-message-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+body[data-page="ajudar"] .help-message-copy h2 {
+    margin: 15px 0 22px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+}
+
+body[data-page="ajudar"] .help-message-copy h2 em {
+    color: #8f1717;
+}
+
+body[data-page="ajudar"] .help-message-copy>p:not(.eyebrow) {
+    color: #625756;
+    font-size: .92rem;
+    line-height: 1.85;
+}
+
+/* BANNER FINAL */
+
+body[data-page="ajudar"] .help-banner {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    min-height: 390px;
+    overflow: hidden;
+    border-radius: 25px;
+    background: #8f1717;
+}
+
+body[data-page="ajudar"] .help-banner-copy {
+    align-self: center;
+    padding: 45px;
+    color: white;
+}
+
+body[data-page="ajudar"] .help-banner-copy h2 {
+    color: white;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+}
+
+body[data-page="ajudar"] .help-banner-copy h2 em {
+    color: white;
+}
+
+body[data-page="ajudar"] .help-banner-copy>p:not(.eyebrow) {
+    color: rgba(255, 255, 255, .85);
+    line-height: 1.8;
+}
+
+body[data-page="ajudar"] .help-banner-photo {
+    min-height: 390px;
+    overflow: hidden;
+}
+
+body[data-page="ajudar"] .help-banner-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* RODAPÉ */
+
+body[data-page="ajudar"] .footer-brand img {
+    display: block;
+    width: 175px;
+    max-width: 100%;
+    height: auto;
+}
+
+body[data-page="ajudar"] .footer-message {
+    color: white;
+}
+
+body[data-page="ajudar"] .footer-message h2 {
+    color: white;
+}
+
+body[data-page="ajudar"] .footer-message p {
+    color: rgba(255, 255, 255, .7);
+}
+
+/* TABLETS */
+
+@media (max-width: 1000px) {
+
+    body[data-page="ajudar"] .help-hero-grid,
+    body[data-page="ajudar"] .help-message-grid {
+        gap: 35px;
+    }
+
+    body[data-page="ajudar"] .help-options-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    body[data-page="ajudar"] .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* TELEMÓVEIS */
+
+@media (max-width: 850px) {
+
+    body[data-page="ajudar"] .help-hero-grid,
+    body[data-page="ajudar"] .help-message-grid,
+    body[data-page="ajudar"] .help-banner {
+        grid-template-columns: 1fr;
+    }
+
+    body[data-page="ajudar"] .help-hero-photo {
+        height: 350px;
+    }
+
+    body[data-page="ajudar"] .help-message-photo {
+        height: 320px;
+    }
+
+    body[data-page="ajudar"] .help-banner-photo {
+        min-height: 260px;
+        max-height: 280px;
+    }
+
+    body[data-page="ajudar"] .help-banner-copy {
+        padding: 35px 28px;
+    }
+}
+
+/* TELEMÓVEIS PEQUENOS */
+
+@media (max-width: 560px) {
+    body[data-page="ajudar"] .brand {
+        flex-basis: 135px;
+        width: 135px;
+    }
+
+    body[data-page="ajudar"] .brand img {
+        max-width: 135px;
+        height: 65px;
+    }
+
+    body[data-page="ajudar"] .help-hero {
+        padding: 45px 0;
+    }
+
+    body[data-page="ajudar"] .help-hero-copy h1 {
+        font-size: clamp(2.4rem, 10vw, 3.2rem);
+    }
+
+    body[data-page="ajudar"] .help-hero-photo {
+        height: 290px;
+    }
+
+    body[data-page="ajudar"] .help-options-grid {
+        grid-template-columns: 1fr;
+    }
+
+    body[data-page="ajudar"] .help-option-photo {
+        height: 220px;
+    }
+
+    body[data-page="ajudar"] .help-message-section {
+        padding: 50px 0;
+    }
+
+    body[data-page="ajudar"] .help-message-photo {
+        height: 270px;
+    }
+
+    body[data-page="ajudar"] .help-banner-copy {
+        padding: 30px 23px;
+    }
+}
+
+
+/* ==========================================
+   CABEÇALHO — LOGÓTIPO À ESQUERDA E MENU À DIREITA
+========================================== */
+
+body[data-page="ajudar"] .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: rgba(255, 254, 253, 0.97);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+body[data-page="ajudar"] .site-header .header-inner {
+    width: 100%;
+    max-width: none;
+    min-height: 85px;
+    margin: 0;
+    padding: 0 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* LOGÓTIPO À ESQUERDA */
+body[data-page="ajudar"] .site-header .brand {
+    flex: 0 0 155px;
+    width: 155px;
+    margin: 0;
+}
+
+body[data-page="ajudar"] .site-header .brand img {
+    display: block;
+    width: 100%;
+    height: 75px;
+    object-fit: contain;
+}
+
+/* MENU À DIREITA */
+body[data-page="ajudar"] .site-header .main-nav {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 22px;
+}
+
+/* TELEMÓVEIS */
+@media (max-width: 850px) {
+    body[data-page="ajudar"] .site-header .header-inner {
+        min-height: 75px;
+        padding: 0 18px;
+        justify-content: space-between;
+    }
+
+    body[data-page="ajudar"] .site-header .brand {
+        flex-basis: 135px;
+        width: 135px;
+    }
+
+    body[data-page="ajudar"] .site-header .brand img {
+        height: 65px;
+    }
+}
+
+
+/* =========================================
+   COMO AJUDAR — MARGENS E ESPAÇAMENTOS
+========================================= */
+
+/* Largura e alinhamento do conteúdo */
+body[data-page="ajudar"] main#conteudo>section .container {
+    width: min(1180px, calc(100% - 48px));
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Espaçamento vertical uniforme */
+body[data-page="ajudar"] .help-hero.section-pad {
+    padding-top: 82px;
+    padding-bottom: 82px;
+}
+
+body[data-page="ajudar"] .help-options-section.section-pad,
+body[data-page="ajudar"] .help-message-section.section-pad,
+body[data-page="ajudar"] .help-final-section.section-pad {
+    padding-top: 86px;
+    padding-bottom: 86px;
+}
+
+/* HERO */
+body[data-page="ajudar"] .help-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+    align-items: center;
+    gap: 60px;
+}
+
+body[data-page="ajudar"] .help-hero-copy {
+    max-width: 590px;
+}
+
+body[data-page="ajudar"] .help-hero-photo {
+    width: 100%;
+    height: 470px;
+    min-width: 0;
+}
+
+/* FORMAS DE AJUDAR */
+body[data-page="ajudar"] .help-options-section .section-heading {
+    display: grid;
+    grid-template-columns: 1fr 0.75fr;
+    align-items: end;
+    gap: 55px;
+    max-width: none;
+    margin: 0 0 42px;
+    text-align: left;
+}
+
+body[data-page="ajudar"] .help-options-section .section-heading .eyebrow {
+    justify-content: flex-start;
+}
+
+body[data-page="ajudar"] .help-options-section .section-heading>p:last-child {
+    max-width: 450px;
+    margin: 0 0 7px;
+}
+
+body[data-page="ajudar"] .help-options-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* MENSAGEM DE DESTAQUE */
+body[data-page="ajudar"] .help-message-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    align-items: center;
+    gap: 60px;
+}
+
+body[data-page="ajudar"] .help-message-photo {
+    height: 480px;
+    min-width: 0;
+}
+
+/* CHAMADA FINAL */
+body[data-page="ajudar"] .help-final-section .help-banner {
+    width: 100%;
+    margin: 0;
+}
+
+/* =========================================
+   TABLETS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    body[data-page="ajudar"] .help-hero-grid,
+    body[data-page="ajudar"] .help-message-grid {
+        gap: 35px;
+    }
+
+    body[data-page="ajudar"] .help-options-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 850px) {
+
+    body[data-page="ajudar"] .help-hero.section-pad,
+    body[data-page="ajudar"] .help-options-section.section-pad,
+    body[data-page="ajudar"] .help-message-section.section-pad,
+    body[data-page="ajudar"] .help-final-section.section-pad {
+        padding-top: 66px;
+        padding-bottom: 66px;
+    }
+
+    body[data-page="ajudar"] .help-hero-grid,
+    body[data-page="ajudar"] .help-message-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    body[data-page="ajudar"] .help-hero-photo {
+        height: 390px;
+    }
+
+    body[data-page="ajudar"] .help-message-photo {
+        height: 360px;
+    }
+
+    body[data-page="ajudar"] .help-options-section .section-heading {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-bottom: 32px;
+    }
+
+    body[data-page="ajudar"] .help-options-section .section-heading>p:last-child {
+        max-width: 600px;
+        margin: 0;
+    }
+}
+
+/* =========================================
+   TELEMÓVEIS
+========================================= */
+
+@media (max-width: 560px) {
+
+    body[data-page="ajudar"] main#conteudo>section .container {
+        width: calc(100% - 32px);
+    }
+
+    body[data-page="ajudar"] .help-hero.section-pad,
+    body[data-page="ajudar"] .help-options-section.section-pad,
+    body[data-page="ajudar"] .help-message-section.section-pad,
+    body[data-page="ajudar"] .help-final-section.section-pad {
+        padding-top: 52px;
+        padding-bottom: 52px;
+    }
+
+    body[data-page="ajudar"] .help-hero-photo {
+        height: 290px;
+    }
+
+    body[data-page="ajudar"] .help-options-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    body[data-page="ajudar"] .help-option-photo {
+        height: 220px;
+    }
+
+    body[data-page="ajudar"] .help-message-photo {
+        height: 300px;
+    }
+
+    body[data-page="ajudar"] .help-banner {
+        grid-template-columns: 1fr;
+    }
+
+    body[data-page="ajudar"] .help-banner-copy {
+        padding: 32px 23px;
+    }
+
+    body[data-page="ajudar"] .help-banner-photo {
+        height: 250px;
+        min-height: 250px;
+    }
+}
+
+
+/* =========================================
+   COMO AJUDAR — CORREÇÃO DAS MARGENS
+========================================= */
+
+/* Alargar o conteúdo de todas as secções */
+body[data-page="ajudar"] main#conteudo>section>.container {
+    width: min(1380px, calc(100% - 96px)) !important;
+    max-width: 1380px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Garantir que a imagem e o texto aproveitam a largura */
+body[data-page="ajudar"] .help-hero-grid,
+body[data-page="ajudar"] .help-message-grid {
+    width: 100%;
+    max-width: none;
+}
+
+/* Espaço entre imagem e texto */
+body[data-page="ajudar"] .help-message-grid {
+    grid-template-columns: 1fr 1.05fr;
+    gap: 65px;
+}
+
+/* Tablet */
+@media (max-width: 850px) {
+
+    body[data-page="ajudar"] main#conteudo>section>.container {
+        width: calc(100% - 48px) !important;
+    }
+
+    body[data-page="ajudar"] .help-message-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}
+
+/* Telemóvel */
+@media (max-width: 768px) {
+
+    body[data-page="ajudar"] main#conteudo>section>.container {
+        width: calc(100% - 32px) !important;
+    }
+}
+
+
+/* COMO AJUDAR — ALARGAR CONTEÚDO DA PÁGINA */
+
+body[data-page="ajudar"] main#conteudo .container {
+    width: min(1450px, calc(100% - 64px)) !important;
+    max-width: 1450px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* Tablet */
+@media (max-width: 850px) {
+    body[data-page="ajudar"] main#conteudo .container {
+        width: calc(100% - 48px) !important;
+    }
+}
+
+/* Telemóvel */
+@media (max-width: 560px) {
+    body[data-page="ajudar"] main#conteudo .container {
+        width: calc(100% - 32px) !important;
+    }
+}
+
+/* =========================================
+   CORREÇÃO DEFINITIVA DA LARGURA
+   Igualar os contentores ao index
+   ========================================= */
+
+body[data-page="ajudar"] .container {
+    width: min(1740px, calc(100% - 48px));
+    max-width: none;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Garantir que as secções ocupam toda a largura disponível */
+body[data-page="ajudar"] main,
+body[data-page="ajudar"] main > section {
+    width: 100%;
+    max-width: none;
+}
+
+/* Telemóveis */
+@media (max-width: 640px) {
+    body[data-page="ajudar"] .container {
+        width: calc(100% - 34px);
+    }
+}
