@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Conhece a história deste gato e descobre como lhe podes dar uma família.">
+    <meta name="theme-color" content="#8f1717">
+
+    <title>Conhece o gato | Gatinhos da Rua</title>
+    
+    
+    <link rel="icon" type="image/png" href="../imagens/favicon.ico" sizes="32x32">
+    <link rel="stylesheet" href="../estilos/index.css">
+    <link rel="stylesheet" href="../estilos/gato.css">
+
+    <script src="../scripts/config.js" defer></script>
+    <script src="../scripts/script.js" defer></script>
+    <script src="../scripts/gato.js" defer></script>
+</head>
+
+<body data-page="adocao">
+
+    <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+    <!-- Cabeçalho -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a class="brand" href="../index.html" aria-label="Gatinhos da Rua - página inicial">
+                <img src="../imagens/logogatinhos.jpeg" alt="Gatinhos da Rua">
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span class="sr-only">Abrir menu</span>
+            </button>
+
+            <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+                <a data-nav="inicio" href="../index.html">Início</a>
+                <a data-nav="adocao" href="adocao.html">Adoção</a>
+                <a data-nav="resgates" href="resgates.html">Resgates</a>
+                <a data-nav="curiosidades" href="curiosidades.html">Curiosidades</a>
+                <a data-nav="loja" href="loja.html">Loja solidária</a>
+                <a data-nav="ajudar" href="como-ajudar.html">Como ajudar</a>
+                <a data-nav="contactos" href="contactos.html">Contactos</a>
+                <a class="nav-cta js-whatsapp" href="#"
+                    data-wa-message="Olá! Gostaria de saber mais sobre a adoção de um gatinho.">
+                    Quero adotar <span aria-hidden="true">↗</span>
+                </a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main id="conteudo">
+
+        <!-- Perfil do gato -->
+        <section class="cat-profile">
+
+            <div class="container">
+
+                <a href="adocao.html" class="back-to-adoption">
+                    <span aria-hidden="true">←</span> Voltar aos gatos disponíveis
+                </a>
+
+                <div class="profile-grid">
+
+                    <!-- Galeria -->
+                    <div class="profile-gallery">
+
+                        <div class="profile-main-image">
+                            <img id="cat-main-image" src="" alt="">
+                            <span class="profile-status" id="cat-status">Para adoção</span>
+                        </div>
+
+                        <div class="profile-thumbnails" id="cat-thumbnails">
+                            <!-- Fotografias inseridas através de gato.js -->
+                        </div>
+
+                    </div>
+
+                    <!-- Informação principal -->
+                    <div class="profile-information">
+
+                        <span class="section-eyebrow">UM NOVO COMEÇO</span>
+
+                        <h1 id="cat-name">Nome do gato</h1>
+
+                        <p class="profile-intro" id="cat-intro"></p>
+
+                        <div class="profile-facts">
+                            <div class="profile-fact">
+                                <span class="fact-label">Idade</span>
+                                <strong id="cat-age"></strong>
+                            </div>
+
+                            <div class="profile-fact">
+                                <span class="fact-label">Sexo</span>
+                                <strong id="cat-sex"></strong>
+                            </div>
+
+                            <div class="profile-fact">
+                                <span class="fact-label">Personalidade</span>
+                                <strong id="cat-personality"></strong>
+                            </div>
+
+                            <div class="profile-fact">
+                                <span class="fact-label">Disponibilidade</span>
+                                <strong id="cat-availability"></strong>
+                            </div>
+                        </div>
+
+                        <a href="https://eu.forms.app/karisantos/untitled-form" target="_blank"
+                            rel="noopener noreferrer" class="profile-adopt-button">
+                            Tenho interesse em adotar
+                            <span aria-hidden="true">↗</span>
+                        </a>
+
+                        <p class="profile-note">
+                            O preenchimento do formulário não garante a adoção.
+                            Cada candidatura será analisada com cuidado.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- História -->
+        <section class="cat-story-section">
+            <div class="container story-container">
+
+                <span class="section-eyebrow">A SUA HISTÓRIA</span>
+
+                <h2>Um bocadinho sobre <span id="cat-name-story">mim</span></h2>
+
+                <div class="cat-story-text" id="cat-story">
+                    <!-- História inserida através de gato.js -->
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Saúde e cuidados -->
+        <section class="cat-care-section">
+            <div class="container">
+
+                <div class="care-heading">
+                    <span class="section-eyebrow">INFORMAÇÃO IMPORTANTE</span>
+                    <h2>Saúde e cuidados</h2>
+                    <p>
+                        A informação disponível sobre cada gato é partilhada
+                        com transparência para ajudar a encontrar a família
+                        mais adequada.
+                    </p>
+                </div>
+
+                <div class="care-grid">
+
+                    <article class="care-card">
+                        <span class="care-icon" aria-hidden="true">♥</span>
+                        <h3>Esterilização</h3>
+                        <p id="cat-sterilized"></p>
+                    </article>
+
+                    <article class="care-card">
+                        <span class="care-icon" aria-hidden="true">✚</span>
+                        <h3>Vacinação</h3>
+                        <p id="cat-vaccines"></p>
+                    </article>
+
+                    <article class="care-card">
+                        <span class="care-icon" aria-hidden="true">✿</span>
+                        <h3>Desparasitação</h3>
+                        <p id="cat-deworming"></p>
+                    </article>
+
+                    <article class="care-card">
+                        <span class="care-icon" aria-hidden="true">♡</span>
+                        <h3>Outras informações</h3>
+                        <p id="cat-health-notes"></p>
+                    </article>
+
+                </div>
+
+                <p class="care-disclaimer">
+                    Mais detalhes sobre a saúde e os cuidados de cada gato podem ser obtidos ao contactar a nossa
+                    equipa.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Chamada para adoção -->
+        <section class="cat-final-cta">
+            <div class="container">
+                <span class="section-eyebrow">PODE COMEÇAR AQUI</span>
+                <h2>Queres fazer parte da história dele?</h2>
+                <p>
+                    Se sentes que podes oferecer um lar seguro e responsável,
+                    dá o primeiro passo e fala connosco.
+                </p>
+
+                <a href="https://eu.forms.app/karisantos/untitled-form" target="_blank" rel="noopener noreferrer"
+                    class="profile-adopt-button">
+                    Preencher formulário de interesse
+                    <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="site-footer">
+
+        <div class="container footer-main">
+
+            <!-- MARCA E REDES SOCIAIS -->
+            <div class="footer-brand">
+
+                <a href="../index.html" aria-label="Gatinhos da Rua — início">
+                    <img src="../imagens/logogatinhossemfundo.jpeg" alt="Logótipo Gatinhos da Rua">
+                </a>
+
+                <!-- REDES SOCIAIS -->
+                <div class="footer-socials">
+
+                    <a href="https://www.instagram.com/pn_gatinhosdarua/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Instagram da Gatinhos da Rua">
+
+                        <span aria-hidden="true">◎</span>
+                        Instagram
+
+                    </a>
+
+                    <a href="https://www.facebook.com/profile.php?id=100094690334325&locale=pt_PT" target="_blank"
+                        rel="noopener noreferrer" aria-label="Facebook da Gatinhos da Rua">
+
+                        <span aria-hidden="true">f</span>
+                        Facebook
+
+                    </a>
+
+                </div>
+
+                <p>
+                    Por cada gato que ajudamos,
+                    damos mais uma oportunidade à vida.
+                </p>
+
+            </div>
+
+
+            <!-- EXPLORAR -->
+            <div class="footer-links">
+
+                <h2>Explorar</h2>
+
+                <a href="../index.html#sobre-nos">Sobre nós</a>
+
+                <a href="adocao.html">Adoção</a>
+
+                <a href="resgates.html">Resgates</a>
+
+                <a href="curiosidades.html">Curiosidades</a>
+
+                <a href="loja.html">Loja solidária</a>
+
+            </div>
+
+
+            <!-- PARTICIPAR -->
+            <div class="footer-links">
+
+                <h2>Participar</h2>
+
+                <a href="como-ajudar.html">Como ajudar</a>
+
+                <a href="contactos.html">Contactos</a>
+
+                <a class="js-whatsapp" href="#" data-wa-message="Olá! Gostaria de falar com a Gatinhos da Rua.">
+
+                    WhatsApp
+
+                </a>
+
+            </div>
+
+
+            <!-- MENSAGEM FINAL -->
+            <div class="footer-message">
+
+                <span class="footer-heart" aria-hidden="true">♥</span>
+
+                <h2>Cada vida importa.</h2>
+
+                <p>
+                    Ajuda-nos a chegar a mais pessoas e a mais gatinhos.
+                </p>
+
+                <a href="como-ajudar.html">
+                    Quero ajudar <span aria-hidden="true">→</span>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- RODAPÉ INFERIOR -->
+        <div class="container footer-bottom">
+
+            <span>
+                Todos os direitos reservados ©
+                <span data-current-year>2026</span> Gatinhos da Rua
+            </span>
+
+            <span>Feito com cuidado e muitas patinhas.</span>
+
+        </div>
+
+    </footer>
