@@ -199,8 +199,8 @@ Uma verdadeira ternura de quatro patinhas, pronta para encher uma casa de amor, 
 
         fotografias: [
             "../imagens/lilica1.png",
-            "https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=1000&q=85",
-            "https://images.unsplash.com/photo-1511044568932-338cba0ad803?auto=format&fit=crop&w=1000&q=85"
+            "",
+            ""
         ],
 
         esterilizada: "Esterilização mediante protocolo de adoptante",
